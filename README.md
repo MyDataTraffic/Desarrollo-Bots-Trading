@@ -23,14 +23,14 @@
 - Gestión de riesgo integrada (Take Profit, Stop Loss, tamaño de posición).
 - Notificaciones vía Telegram (alertas de operación, estado del bot).
 - Pruebas en cuenta de simulación antes de pasar a real.
-- Entrega del complemento listo para importar en tu plataforma.
+- Entrega del complemento listo para importar en Ninja Trader 8.
 
 ## 🔄 ¿Cómo funciona?
 
 1. **Me envías tu idea** — en cualquier formato: una descripción, un documento, capturas de tu sistema manual, o incluso código a medio hacer.
 2. **Te hago una valoración gratuita** — viabilidad, tiempos estimados y presupuesto, sin compromiso.
 3. **Si aceptas, me pongo a desarrollarlo** — con seguimiento y pruebas durante el proceso.
-4. **Entrega final** — tu bot, probado en simulación, listo para usar.
+4. **Entrega final** — tu bot, probado en simulación, listo para usar en Ninja trader 8.
 
 ## 💬 Pide tu valoración gratis
 
